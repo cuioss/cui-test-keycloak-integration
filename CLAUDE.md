@@ -30,7 +30,7 @@ A Java test library providing pre-configured Keycloak integration test infrastru
 ./mvnw site
 ```
 
-CI builds against Java 21 and 25 (configured in `.github/project.yml`).
+CI builds against Java 25 and 27 (configured in `.github/project.yml`).
 
 ## Architecture
 
