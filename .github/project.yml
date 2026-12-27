@@ -29,7 +29,6 @@ github-automation:
 
 consumers:
   - cuioss-parent-pom:version.cui.test.keycloak.integration
-  - nifi-extensions:version.cui.test.keycloak.integration
 
 dependency-propagation:
   group-id: de.cuioss.test
